@@ -1,0 +1,17 @@
+{
+  "checkpoint_step": 11859,
+  "training_manifest_sha256": "2df7bc86e1f34dd5f1137d998833361b01021c85f3b1cea010355b34ed5596fa",
+  "training_files_sha256": {
+    "train.py": "a06dc8ea62aa9d94c01f10c0c0840b36ce2792d14630d1d99e99d4c20222e1e9",
+    "training/__init__.py": "0fd20a21cc5dac9694950b1624fbe8e42c2eaec2aee996038eaaf646f63ce4bf",
+    "training/data.py": "1098d08070b0cf2edd5c476a984f0a1e38d40c4dd2d320a4f8517258e611dd73",
+    "training/formatting.py": "abc0bf5d31b18177def4f8e2e6da3f7ca2fc84a32afad72397f56ac8a8cb0730",
+    "training/losses.py": "3660ae8d668a46a4c36566125af2d0c89389c78b6c14b8367170bcb88d05bf60",
+    "training/metrics.py": "75cd064e4d6309ff5507ec0978f063d740f626a5d62584c0dd623597b1311b6b",
+    "training/modeling.py": "66c637267a7125badf6169180d0d3a16374e402bcce0497de384fef338e51690",
+    "training/smoke_fixture.py": "01e6ed40d62e40ca870e9133b1008000aa03661907ed353ae997c59fdddabe17",
+    "experiments/clef_flash/train_clef.py": "436d57a0a6de8d5f407e70afd9aa9c7617c76b1ea9434a0374d81c3d52e9999c",
+    "scripts/train_multisource.py": "8227832348e44966125fd0ab8ebb4352376d74ff6b3bf2b5e43c16a5b3d83305",
+    "experiments/clef_flash/CLEF_REFERENCE.json": "30109acf338d0923a84743bbb4ad97e7cd7194d118fca95b96648ff1a12fdd2a"
+  }
+}
