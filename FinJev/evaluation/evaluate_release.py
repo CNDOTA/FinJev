@@ -24,13 +24,55 @@ def read_json(path):
     return json.loads(path.read_text())
 
 
+def task_file_rows(bundle, entries, split):
+    gold = split.endswith("_gold")
+    split = split.removesuffix("_gold")
+    columns = ["id", "task", "source", "question_key", "benchmark_split"]
+    columns.extend(["weight", "observations_json"] if gold else ["request_json"])
+    result = []
+    for name, entry in entries.items():
+        expected = entry["by_split"].get(split, 0)
+        if not expected:
+            continue
+        if not name.isidentifier():
+            raise ValueError(f"Invalid benchmark task file name: {name}")
+        number = entry.get("task_number")
+        if number is not None and not (number.isascii() and number.removeprefix("O").isdecimal()):
+            raise ValueError(f"Invalid task number for {name}")
+        filename = f"{number}_{name}.parquet" if number is not None else f"{name}.parquet"
+        relative_path = Path("data") / filename
+        if entry["path"] != relative_path.as_posix():
+            raise ValueError(f"Unexpected path for {name}")
+        path = bundle / relative_path
+        if sha256(path) != entry["sha256"]:
+            raise ValueError(f"Benchmark fingerprint differs: {name}")
+        table = pq.ParquetFile(path).read(columns=columns)
+        selected = []
+        for row in table.to_pylist():
+            if row["benchmark_split"] == split:
+                if row["task"] != entry["task"]:
+                    raise ValueError(f"Unexpected task in {name}")
+                del row["benchmark_split"]
+                selected.append(row)
+        if table.num_rows != entry["rows"] or len(selected) != expected:
+            raise ValueError(f"Unexpected row count in {name}")
+        result.extend(selected)
+    return result
+
+
 def rows(bundle, split):
-    entry = read_json(bundle/"BENCHMARK.json")["files"][split]
-    path = bundle/"data"/f"{split}.parquet"
-    if sha256(path) != entry["sha256"]:
-        raise ValueError(f"Benchmark fingerprint differs: {split}")
-    result = pq.read_table(path).to_pylist()
-    if len(result) != entry["rows"] or len({row["id"] for row in result}) != len(result):
+    manifest = read_json(bundle / "BENCHMARK.json")
+    if manifest.get("layout") == "per_task":
+        result = task_file_rows(bundle, manifest["files"], split)
+    else:
+        entry = manifest["files"][split]
+        path = bundle / "data" / f"{split}.parquet"
+        if sha256(path) != entry["sha256"]:
+            raise ValueError(f"Benchmark fingerprint differs: {split}")
+        result = pq.ParquetFile(path).read().to_pylist()
+        if len(result) != entry["rows"]:
+            raise ValueError(f"Unexpected row count in {split}")
+    if len({row["id"] for row in result}) != len(result):
         raise ValueError(f"Wrong or duplicate cases in {split}")
     return result
 

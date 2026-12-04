@@ -139,6 +139,8 @@ python -m FinJev.evaluation.evaluate_release score \
 
 Use the same split name for prediction and scoring. Select `ordered` for the severity and rating questions or `ood` for the held-out sources, and use a new predictions path for each run. For backbone evaluation, omit `--adapter`. Prediction records have an ID and a vector of probabilities. Binary vectors use the order `[P(Yes), P(No)]`, and ordered vectors follow the question's criteria.
 
+The evaluator reads both the complete paper bundle and the Hugging Face task-file edition. In the task-file edition, Fannie Mae is an empty placeholder and the evaluator aggregates over the tasks with data in that edition. Its scores use that edition's coverage.
+
 <a name="reproduce-training"></a>
 
 ## 🛠️ Reproduce training
