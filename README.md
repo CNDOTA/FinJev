@@ -16,11 +16,11 @@ Financial analysts use risk scores to decide which cases to review first and whi
 
 ## 📚 JevFinBench
 
-| Configuration | Size | Coverage |
+| Configuration | Questions | Coverage |
 |---|---:|---|
-| `binary` | 39,616 questions | Yes/no event prediction across 30 tasks |
-| `ordered` | 7,648 questions | 7,350 repayment severity questions and 298 corporate credit rating questions |
-| `ood` | 4,000 questions | French motor liability and CardSim payment fraud, 2,000 each |
+| `binary` | 39,616 | Yes/no event prediction across 30 tasks |
+| `ordered` | 7,648 | 7,350 repayment severity questions and 298 corporate credit rating questions |
+| `ood` | 4,000 | French motor liability and CardSim payment fraud, 2,000 each |
 
 The main test covers **31 tasks, 39,914 distinct cases, and 47,264 questions**. In ten repayment tasks, the binary and severity questions share cases. French motor liability and CardSim are held out from fine-tuning and checkpoint selection.
 
@@ -73,14 +73,14 @@ The weight file's SHA-256 is `b2982c735abe4a7acb41c0bab923cd55652bb25d1aef702e89
 
 Results are macro-averaged over the 30 tasks after averaging available source scores within each task. R@5% and R@10% measure the share of positive observations captured by reviewing the highest-scored 5% and 10% within each source.
 
-| Model | ROC-AUC ↑ [95% CI] | AP ↑ | Brier ↓ | NLL ↓ | ECE ↓ | R@5% ↑ | R@10% ↑ |
+| Model | ROC-AUC&nbsp;↑&nbsp;[95%&nbsp;CI] | AP ↑ | Brier ↓ | NLL ↓ | ECE ↓ | R@5% ↑ | R@10% ↑ |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| **FinJev (9B)** | **0.7805** [0.7714, 0.7899] | **0.4156** | **0.0689** | **0.2302** | **0.0338** | **26.33%** | **38.49%** |
-| Clef-Flash (9B) | 0.6449 [0.6334, 0.6562] | 0.2171 | 0.2043 | 0.6328 | 0.2526 | 11.94% | 22.52% |
-| Perplexity Decider (27B) | 0.6422 [0.6295, 0.6540] | 0.2204 | 0.1803 | 0.5586 | 0.2420 | 12.85% | 21.17% |
-| WeMM-JEV (27B) | 0.6345 [0.6221, 0.6455] | 0.2203 | 0.2050 | 0.6641 | 0.2615 | 14.33% | 21.32% |
-| Clef (27B) | 0.6325 [0.6197, 0.6442] | 0.2154 | 0.2292 | 0.7270 | 0.2757 | 13.42% | 22.00% |
-| Qwen3.5 (9B) | 0.5880 [0.5707, 0.6036] | 0.2065 | 0.2149 | 0.6199 | 0.3077 | 9.38% | 17.10% |
+| **FinJev (9B)** | **0.7805**&nbsp;[0.7714,&nbsp;0.7899] | **0.4156** | **0.0689** | **0.2302** | **0.0338** | **26.33%** | **38.49%** |
+| Clef-Flash (9B) | 0.6449&nbsp;[0.6334,&nbsp;0.6562] | 0.2171 | 0.2043 | 0.6328 | 0.2526 | 11.94% | 22.52% |
+| Perplexity Decider (27B) | 0.6422&nbsp;[0.6295,&nbsp;0.6540] | 0.2204 | 0.1803 | 0.5586 | 0.2420 | 12.85% | 21.17% |
+| WeMM-JEV (27B) | 0.6345&nbsp;[0.6221,&nbsp;0.6455] | 0.2203 | 0.2050 | 0.6641 | 0.2615 | 14.33% | 21.32% |
+| Clef (27B) | 0.6325&nbsp;[0.6197,&nbsp;0.6442] | 0.2154 | 0.2292 | 0.7270 | 0.2757 | 13.42% | 22.00% |
+| Qwen3.5 (9B) | 0.5880&nbsp;[0.5707,&nbsp;0.6036] | 0.2065 | 0.2149 | 0.6199 | 0.3077 | 9.38% | 17.10% |
 
 FinJev improves macro ROC-AUC by **13.56 percentage points** over Clef-Flash (paired 95% CI [12.46, 14.86]). The reliability plots compare returned probabilities with observed event rates overall and in each risk category.
 
