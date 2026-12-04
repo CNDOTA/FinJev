@@ -30,6 +30,8 @@ Each task specifies an event or ordered outcome. Requests follow the Clef schema
 
 ### Download JevFinBench
 
+Before using the Fannie Mae loan-level component, obtain access through the [official Fannie Mae Single-Family Loan Performance Data page](https://capitalmarkets.fanniemae.com/credit-risk-transfer/fannie-mae-single-family-loan-performance-data#data-access) and confirm that the applicable terms cover your intended use. Contact Fannie Mae through that page for permission to host or redistribute loan-level records outside the scope of your license.
+
 From the code repository root, install the project dependencies and set `JEVFINBENCH_REPO` to the Hugging Face dataset repository ID in `owner/name` form.
 
 ```bash
