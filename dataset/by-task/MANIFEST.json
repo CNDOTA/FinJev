@@ -1,0 +1,935 @@
+{
+  "training_manifest_sha256": "2df7bc86e1f34dd5f1137d998833361b01021c85f3b1cea010355b34ed5596fa",
+  "scope": "per-task distribution of original epoch draws and frozen checkpoint-selection cases",
+  "totals": {
+    "train_e0.jsonl.gz": 68287,
+    "train_e1.jsonl.gz": 68287,
+    "train_e2.jsonl.gz": 68287,
+    "selection.jsonl.gz": 3223
+  },
+  "tasks": [
+    {
+      "task_number": "01",
+      "task": "jevfinbench/berka",
+      "title": "Berka",
+      "directory": "01_berka",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 328,
+        "train_e1.jsonl.gz": 328,
+        "train_e2.jsonl.gz": 328,
+        "selection.jsonl.gz": 0
+      },
+      "files": {},
+      "status": "withheld",
+      "reason": "Redistribution terms pending for the PKDD 1999 bank records.",
+      "source_url": "https://lisp.vse.cz/pkdd99/Challenge/berka.htm"
+    },
+    {
+      "task_number": "02",
+      "task": "jevfinbench/bondora",
+      "title": "Bondora",
+      "directory": "02_bondora",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 5935,
+        "train_e1.jsonl.gz": 5935,
+        "train_e2.jsonl.gz": 5935,
+        "selection.jsonl.gz": 400
+      },
+      "files": {},
+      "status": "withheld",
+      "reason": "Bondora portal terms restrict third-party sharing. The Kaggle mirror alone does not establish permission from Bondora.",
+      "source_url": "https://bondora.com/en/terms/"
+    },
+    {
+      "task_number": "03",
+      "task": "jevfinbench/gmsc",
+      "title": "GMSC",
+      "directory": "03_gmsc",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 5935,
+        "train_e1.jsonl.gz": 5935,
+        "train_e2.jsonl.gz": 5935,
+        "selection.jsonl.gz": 400
+      },
+      "files": {},
+      "status": "withheld",
+      "reason": "Kaggle competition data. The OpenML mirror lists public access. Permission for redistribution of the processed records is unverified.",
+      "source_url": "https://www.kaggle.com/competitions/GiveMeSomeCredit/rules"
+    },
+    {
+      "task_number": "04",
+      "task": "jevfinbench/prosper",
+      "title": "Prosper",
+      "directory": "04_prosper",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 5935,
+        "train_e1.jsonl.gz": 5935,
+        "train_e2.jsonl.gz": 5935,
+        "selection.jsonl.gz": 400
+      },
+      "files": {},
+      "status": "withheld",
+      "reason": "Redistribution terms pending for the Prosper Marketplace snapshot distributed through Udacity.",
+      "source_url": "https://www.udacity.com/course/data-analyst-nanodegree--nd002"
+    },
+    {
+      "task_number": "05",
+      "task": "jevfinbench/fannie",
+      "title": "Fannie Mae",
+      "directory": "05_fannie_mae",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 17236,
+        "train_e1.jsonl.gz": 17236,
+        "train_e2.jsonl.gz": 17236,
+        "selection.jsonl.gz": 400
+      },
+      "files": {},
+      "status": "withheld",
+      "reason": "Fannie Mae requires written consent for redistribution of loan performance records. Permission remains pending.",
+      "source_url": "https://capitalmarkets.fanniemae.com/credit-risk-transfer/fannie-mae-single-family-loan-performance-data#data-access"
+    },
+    {
+      "task_number": "06",
+      "task": "jevfinbench/heloc",
+      "title": "HELOC",
+      "directory": "06_heloc",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 8890,
+        "train_e1.jsonl.gz": 8890,
+        "train_e2.jsonl.gz": 8890,
+        "selection.jsonl.gz": 340
+      },
+      "files": {},
+      "status": "withheld",
+      "reason": "OpenML records custom FICO terms and an unknown Kaggle license. Permission to redistribute this processed snapshot is unverified.",
+      "source_url": "https://www.openml.org/api/v1/json/data/45553"
+    },
+    {
+      "task_number": "07",
+      "task": "jevfinbench/hmeq",
+      "title": "HMEQ",
+      "directory": "07_hmeq",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 5000,
+        "train_e1.jsonl.gz": 5000,
+        "train_e2.jsonl.gz": 5000,
+        "selection.jsonl.gz": 0
+      },
+      "files": {
+        "train_e0.jsonl.gz": {
+          "rows": 5000,
+          "sha256": "45d098310afca217de71b558784568bc15ab3cffd9c314d15a2b9737849a81ca"
+        },
+        "train_e1.jsonl.gz": {
+          "rows": 5000,
+          "sha256": "6a7d0684206a9bcb24511805fcf59561726c75e1085a40f52aef553fa3a0d864"
+        },
+        "train_e2.jsonl.gz": {
+          "rows": 5000,
+          "sha256": "38d9313554220bdaf0476cd546422f2d609b65688d971d9e090b1e4dfb6b6529"
+        }
+      },
+      "status": "included",
+      "source_sets": [
+        "hmeq"
+      ],
+      "data_licenses": [
+        {
+          "name": "CC0 1.0",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "sources": [
+        {
+          "name": "OpenML data record",
+          "url": "https://www.openml.org/d/43320"
+        },
+        {
+          "name": "Data license metadata",
+          "url": "https://www.openml.org/api/v1/json/data/43320"
+        }
+      ],
+      "source_notice": "Baesens, R\u00f6sch, and Scheule, Credit Risk Analytics (HMEQ). OpenML 43320 lists CC0."
+    },
+    {
+      "task_number": "08",
+      "task": "jevfinbench/pakdd2010",
+      "title": "Brazil card",
+      "directory": "08_pakdd2010",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 20000,
+        "train_e1.jsonl.gz": 20000,
+        "train_e2.jsonl.gz": 20000,
+        "selection.jsonl.gz": 400
+      },
+      "files": {},
+      "status": "withheld",
+      "reason": "Redistribution terms pending for the PAKDD 2010 credit-card competition records.",
+      "source_url": "https://www.researchgate.net/publication/225802837_The_PAKDD-2010_Data_Mining_Competition"
+    },
+    {
+      "task_number": "09",
+      "task": "jevfinbench/lt_vehicle",
+      "title": "LT Vehicle",
+      "directory": "09_lt_vehicle",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 20000,
+        "train_e1.jsonl.gz": 20000,
+        "train_e2.jsonl.gz": 20000,
+        "selection.jsonl.gz": 400
+      },
+      "files": {},
+      "status": "withheld",
+      "reason": "OpenML lists the archive as Public. An explicit redistribution license for the originating L&T competition data is unverified.",
+      "source_url": "https://www.openml.org/api/v1/json/data/46430"
+    },
+    {
+      "task_number": "10",
+      "task": "jevfinbench/sba",
+      "title": "SBA",
+      "directory": "10_sba",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 20000,
+        "train_e1.jsonl.gz": 20000,
+        "train_e2.jsonl.gz": 20000,
+        "selection.jsonl.gz": 400
+      },
+      "files": {
+        "train_e0.jsonl.gz": {
+          "rows": 20000,
+          "sha256": "790b8efd52c9b101cb4b9c054fb6eb4a548b554a0271aca0061b4c382ec76522"
+        },
+        "train_e1.jsonl.gz": {
+          "rows": 20000,
+          "sha256": "eece4fa77d3330d670c5626e776341e998961e9d20211e492251a6291fdd1ea8"
+        },
+        "train_e2.jsonl.gz": {
+          "rows": 20000,
+          "sha256": "88c16a0edb8689d41704c9afa21519ebee22df74af9f77bf5a27c04b9e51c5a7"
+        },
+        "selection.jsonl.gz": {
+          "rows": 400,
+          "sha256": "edf0c592a72528e9d586991c40de3d3b3046164914a0590f373aa20fb10c110d"
+        }
+      },
+      "status": "included",
+      "source_sets": [
+        "sba",
+        "sba_504",
+        "sba_foia_7a"
+      ],
+      "data_licenses": [
+        {
+          "name": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "sources": [
+        {
+          "name": "SBAnational archive",
+          "url": "https://www.kaggle.com/datasets/mirbektoktogaraev/should-this-loan-be-approved-or-denied"
+        },
+        {
+          "name": "Li et al. (2018)",
+          "url": "https://doi.org/10.1080/10691898.2018.1434342"
+        },
+        {
+          "name": "SBA FOIA data and public-domain mark",
+          "url": "https://catalog.data.gov/dataset/sba-7a-and-504-loan-data-reports"
+        }
+      ],
+      "source_notice": "Li, Mickel, and Taylor (2018) for the SBAnational component. The source archive lists CC BY-SA 4.0. The SBA FOIA 7(a) and 504 components are U.S. public-domain data."
+    },
+    {
+      "task_number": "11",
+      "task": "finben/polish",
+      "title": "Polish bankruptcy",
+      "directory": "11_polish",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 5638,
+        "train_e1.jsonl.gz": 5638,
+        "train_e2.jsonl.gz": 5638,
+        "selection.jsonl.gz": 853
+      },
+      "files": {
+        "train_e0.jsonl.gz": {
+          "rows": 5638,
+          "sha256": "7e8dfae620e1da80c02b1ef103a2b1ebaff0f1fd1af2842e845fb6f2c09ddd4b"
+        },
+        "train_e1.jsonl.gz": {
+          "rows": 5638,
+          "sha256": "b8868ef2c41956f0f6988dcbe50bc70485545ce3d9f329527396d98e1d66fbda"
+        },
+        "train_e2.jsonl.gz": {
+          "rows": 5638,
+          "sha256": "ee369dc4a36efb86c59e7ba95999fdc4ac24fc34422312b63ab8dba671539f22"
+        },
+        "selection.jsonl.gz": {
+          "rows": 853,
+          "sha256": "1fdfc467ed464761629d0a8e53fef053b546eb22d1eaeb5546294b2638d8bb67"
+        }
+      },
+      "status": "included",
+      "source_sets": [
+        "polish_bankruptcy",
+        "finben_polish"
+      ],
+      "data_licenses": [
+        {
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "sources": [
+        {
+          "name": "UCI dataset and license",
+          "url": "https://archive.ics.uci.edu/dataset/365/polish+companies+bankruptcy"
+        },
+        {
+          "name": "FinBen task",
+          "url": "https://huggingface.co/datasets/TheFinAI/en-polish"
+        },
+        {
+          "name": "FinBen",
+          "url": "https://arxiv.org/abs/2402.12659"
+        },
+        {
+          "name": "CALM",
+          "url": "https://arxiv.org/abs/2310.00566"
+        }
+      ],
+      "source_notice": "Zi\u0119ba, Tomczak, and Tomczak (2016), Polish Companies Bankruptcy. This task groups the UCI 5th-year and FinBen/CALM versions. The archived FinBen dataset card and UCI list CC BY 4.0."
+    },
+    {
+      "task_number": "12",
+      "task": "jevfinbench/us_bankruptcy",
+      "title": "US bankruptcy",
+      "directory": "12_us_bankruptcy",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 2818,
+        "train_e1.jsonl.gz": 2819,
+        "train_e2.jsonl.gz": 2819,
+        "selection.jsonl.gz": 400
+      },
+      "files": {
+        "train_e0.jsonl.gz": {
+          "rows": 2818,
+          "sha256": "913ec0dbf284ecbdd32d574def631b7876070fc13a825d52a975bf72dafbe62e"
+        },
+        "train_e1.jsonl.gz": {
+          "rows": 2819,
+          "sha256": "6039d19373c158c2f19a5ea2cc38fb58e523b49e7d08c56bf77ddc8a30c9e6b4"
+        },
+        "train_e2.jsonl.gz": {
+          "rows": 2819,
+          "sha256": "45812ed49cb7f68eb1429c5927566635e890fc37d7fbbb9b900ebab107481c01"
+        },
+        "selection.jsonl.gz": {
+          "rows": 400,
+          "sha256": "71a7d9ec6041e1c98b5016950726428dd8fb8d50351f45c316068d04f444a2d6"
+        }
+      },
+      "status": "included",
+      "source_sets": [
+        "us_bankruptcy"
+      ],
+      "data_licenses": [
+        {
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Author dataset and license",
+          "url": "https://github.com/sowide/bankruptcy_dataset/blob/main/LICENSE.md"
+        },
+        {
+          "name": "Publication",
+          "url": "https://doi.org/10.3390/fi14080244"
+        },
+        {
+          "name": "Archive used",
+          "url": "https://www.kaggle.com/datasets/utkarshx27/american-companies-bankruptcy-prediction-dataset"
+        }
+      ],
+      "source_notice": "Lombardo et al. (2022), American companies in the stock market. The author release licenses the anonymized data under CC BY 4.0. The FinJev input uses the Kaggle copy of that anonymized release."
+    },
+    {
+      "task_number": "13",
+      "task": "jevfinbench/amlworld",
+      "title": "AMLWorld",
+      "directory": "13_amlworld",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 10000,
+        "train_e1.jsonl.gz": 10000,
+        "train_e2.jsonl.gz": 10000,
+        "selection.jsonl.gz": 400
+      },
+      "files": {
+        "train_e0.jsonl.gz": {
+          "rows": 10000,
+          "sha256": "56271a75cec4a900596939fa0337436ef886a09004646a89e96f05c2170f3996"
+        },
+        "train_e1.jsonl.gz": {
+          "rows": 10000,
+          "sha256": "9d8feda3e8a5c6f6f8bdc9af297ab3df60130dfb19689be79d30e83e9288c50c"
+        },
+        "train_e2.jsonl.gz": {
+          "rows": 10000,
+          "sha256": "f6193692d80a735badba409acf227ae07e15c7a47f4365a60257ecdcd0a80963"
+        },
+        "selection.jsonl.gz": {
+          "rows": 400,
+          "sha256": "397d6b697ce7936e60dee11872375c03aa50bebe2e0cd637b1a5284d4f8b65c0"
+        }
+      },
+      "status": "included",
+      "source_sets": [
+        "amlworld_hi_medium",
+        "amlworld_hi_small",
+        "amlworld_li_medium",
+        "amlworld_li_small"
+      ],
+      "data_licenses": [
+        {
+          "name": "CDLA-Sharing 1.0",
+          "url": "https://cdla.dev/sharing-1-0/"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IBM data release",
+          "url": "https://www.kaggle.com/datasets/ealtman2019/ibm-transactions-for-anti-money-laundering-aml"
+        },
+        {
+          "name": "Publication",
+          "url": "https://arxiv.org/abs/2306.16424"
+        }
+      ],
+      "source_notice": "IBM AMLWorld, Altman et al. (2023). The source lists CDLA-Sharing 1.0. These files are enhanced data derived from the four published synthetic AMLWorld datasets."
+    },
+    {
+      "task_number": "14",
+      "task": "uk_payments",
+      "title": "UK supplier payments",
+      "directory": "14_uk_payments",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 4240,
+        "train_e1.jsonl.gz": 4240,
+        "train_e2.jsonl.gz": 4240,
+        "selection.jsonl.gz": 400
+      },
+      "files": {},
+      "status": "withheld",
+      "reason": "The official portal provides access to corporate filings. An applicable license for redistributing the processed bulk reporting snapshot is unverified.",
+      "source_url": "https://www.gov.uk/check-when-businesses-pay-invoices"
+    },
+    {
+      "task_number": "15",
+      "task": "fdic_failure",
+      "title": "U.S. bank failure",
+      "directory": "15_fdic_failure",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 11275,
+        "train_e1.jsonl.gz": 11275,
+        "train_e2.jsonl.gz": 11275,
+        "selection.jsonl.gz": 400
+      },
+      "files": {
+        "train_e0.jsonl.gz": {
+          "rows": 11275,
+          "sha256": "d9484df579c36e1bef2b03e945358bf3f76e14c5598577c3db33c4e24a3a8ec0"
+        },
+        "train_e1.jsonl.gz": {
+          "rows": 11275,
+          "sha256": "c0ddeec759c0815598622a1fd7e15f572cbbe4d6079368d24ec74837a3e1637e"
+        },
+        "train_e2.jsonl.gz": {
+          "rows": 11275,
+          "sha256": "d1064017db8716f1fea68562d543b699b386885d53a4f2617bc68997f13bb5ca"
+        },
+        "selection.jsonl.gz": {
+          "rows": 400,
+          "sha256": "198a48d15be88ae0aaa017d7fe960a2f0e8850bd613bc06c7fb47fa2bf15c61e"
+        }
+      },
+      "status": "included",
+      "source_sets": [
+        "fdic_failure"
+      ],
+      "data_licenses": [
+        {
+          "name": "U.S. public domain",
+          "url": "https://www.usa.gov/publicdomain/label/1.0/"
+        }
+      ],
+      "sources": [
+        {
+          "name": "BankFind API",
+          "url": "https://api.fdic.gov/banks/docs/"
+        },
+        {
+          "name": "Failed Bank List",
+          "url": "https://www.fdic.gov/bank-failures/failed-bank-list"
+        },
+        {
+          "name": "FDIC copyright terms",
+          "url": "https://archive.fdic.gov/Content%20and%20Copyright"
+        }
+      ],
+      "source_notice": "Federal Deposit Insurance Corporation, BankFind Suite financials and Failed Bank List. The source consists of U.S. government banking data."
+    },
+    {
+      "task_number": "16",
+      "task": "motor_tpl_claim",
+      "title": "Belgium and Netherlands motor TPL",
+      "directory": "16_motor_tpl_claim",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 19163,
+        "train_e1.jsonl.gz": 19163,
+        "train_e2.jsonl.gz": 19163,
+        "selection.jsonl.gz": 400
+      },
+      "files": {},
+      "status": "withheld",
+      "reason": "The task combines two independently released insurance portfolios. Dataset-level redistribution terms for both underlying portfolios are pending.",
+      "source_url": "https://dutangc.github.io/CASdatasets/reference/beMTPL97.html"
+    },
+    {
+      "task_number": "17",
+      "task": "bank_account_opening_fraud_baf",
+      "title": "Feedzai BAF",
+      "directory": "17_bank_account_opening_fraud_baf",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 20000,
+        "train_e1.jsonl.gz": 20000,
+        "train_e2.jsonl.gz": 20000,
+        "selection.jsonl.gz": 400
+      },
+      "files": {},
+      "status": "withheld",
+      "reason": "The authors\u2019 datasheet lists CC BY-NC-ND 4.0. The Kaggle listing records CC BY-NC-SA 4.0. Terms for redistributing this transformed snapshot need clarification.",
+      "source_url": "https://github.com/feedzai/bank-account-fraud/blob/main/documents/datasheet.pdf"
+    },
+    {
+      "task_number": "18",
+      "task": "spanish_home_insurance",
+      "title": "Spanish home insurance",
+      "directory": "18_spanish_home_insurance",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 6913,
+        "train_e1.jsonl.gz": 6913,
+        "train_e2.jsonl.gz": 6913,
+        "selection.jsonl.gz": 400
+      },
+      "files": {},
+      "status": "withheld",
+      "reason": "The academic data page provides a download. Terms for redistributing the processed policy-level data are pending.",
+      "source_url": "https://openacttextdev.github.io/LDA_Ed2/DataResources.html#spanish-personal-insurance-data"
+    },
+    {
+      "task_number": "19",
+      "task": "european_inpatient_claim_payment",
+      "title": "European health insurance",
+      "directory": "19_european_inpatient_claim_payment",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 1362,
+        "train_e1.jsonl.gz": 1362,
+        "train_e2.jsonl.gz": 1362,
+        "selection.jsonl.gz": 400
+      },
+      "files": {},
+      "status": "withheld",
+      "reason": "The CASdatasets package states a package license. An applicable redistribution license for the original health insurance portfolio is unverified.",
+      "source_url": "https://dutangc.github.io/CASdatasets/reference/euhealthinsurance.html"
+    },
+    {
+      "task_number": "20",
+      "task": "ieee_cis_payment_fraud",
+      "title": "IEEE-CIS",
+      "directory": "20_ieee_cis_payment_fraud",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 12483,
+        "train_e1.jsonl.gz": 12483,
+        "train_e2.jsonl.gz": 12483,
+        "selection.jsonl.gz": 400
+      },
+      "files": {},
+      "status": "withheld",
+      "reason": "IEEE-CIS competition rules restrict third-party redistribution of the competition data.",
+      "source_url": "https://www.kaggle.com/competitions/ieee-fraud-detection/rules"
+    },
+    {
+      "task_number": "21",
+      "task": "vehicle_claim_fraud",
+      "title": "Vehicle claims fraud",
+      "directory": "21_vehicle_claim_fraud",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 692,
+        "train_e1.jsonl.gz": 692,
+        "train_e2.jsonl.gz": 692,
+        "selection.jsonl.gz": 400
+      },
+      "files": {},
+      "status": "withheld",
+      "reason": "The Kaggle mirror lists CC0. Redistribution rights for the underlying claims database are unverified.",
+      "source_url": "https://www.kaggle.com/datasets/shivamb/vehicle-claim-fraud-detection"
+    },
+    {
+      "task_number": "22",
+      "task": "home_credit_default",
+      "title": "Home Credit",
+      "directory": "22_home_credit_default",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 5935,
+        "train_e1.jsonl.gz": 5935,
+        "train_e2.jsonl.gz": 5935,
+        "selection.jsonl.gz": 400
+      },
+      "files": {},
+      "status": "withheld",
+      "reason": "The originating competition governs access. Permission to redistribute the processed Home Credit records is unverified.",
+      "source_url": "https://www.kaggle.com/competitions/home-credit-credit-risk-model-stability/rules"
+    },
+    {
+      "task_number": "23",
+      "task": "finben/australian",
+      "title": "Australian",
+      "directory": "23_australian",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 482,
+        "train_e1.jsonl.gz": 482,
+        "train_e2.jsonl.gz": 482,
+        "selection.jsonl.gz": 69
+      },
+      "files": {
+        "train_e0.jsonl.gz": {
+          "rows": 482,
+          "sha256": "90e5ed17b728177b4cec68c9aeeff5ccf914f0e5b6ba9547896ec82712c88efb"
+        },
+        "train_e1.jsonl.gz": {
+          "rows": 482,
+          "sha256": "43ccc1f9c6051c5f5185ea6fcbd420764ecbf6107f3e3f13988c77cc8ae7d928"
+        },
+        "train_e2.jsonl.gz": {
+          "rows": 482,
+          "sha256": "fdee7564bc571c18e40e8e18c91f5e9d0a273c69eb2cfb4fa89698381a9690f8"
+        },
+        "selection.jsonl.gz": {
+          "rows": 69,
+          "sha256": "95504c63b4c238049129a4c5c8765ef60fd06b1d21632f360b6913d055467d6a"
+        }
+      },
+      "status": "included",
+      "source_sets": [
+        "finben_australian"
+      ],
+      "data_licenses": [
+        {
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "sources": [
+        {
+          "name": "UCI dataset and license",
+          "url": "https://doi.org/10.24432/C59012"
+        },
+        {
+          "name": "FinBen task and license",
+          "url": "https://huggingface.co/datasets/TheFinAI/en-australian"
+        },
+        {
+          "name": "FinBen",
+          "url": "https://arxiv.org/abs/2402.12659"
+        }
+      ],
+      "source_notice": "Ross Quinlan, Statlog Australian Credit Approval. Attribute the original dataset and its FinBen rendering."
+    },
+    {
+      "task_number": "24",
+      "task": "finben/german",
+      "title": "German",
+      "directory": "24_german",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 640,
+        "train_e1.jsonl.gz": 640,
+        "train_e2.jsonl.gz": 640,
+        "selection.jsonl.gz": 90
+      },
+      "files": {
+        "train_e0.jsonl.gz": {
+          "rows": 640,
+          "sha256": "57959ffddbb860580b85142e910ea4f583dddf9d0b969395b1ff3145cd2ba00a"
+        },
+        "train_e1.jsonl.gz": {
+          "rows": 640,
+          "sha256": "62eedd36d240cc4e360d39c115bcaaa75a6fd35234d666c5c1d991a62a7b8129"
+        },
+        "train_e2.jsonl.gz": {
+          "rows": 640,
+          "sha256": "66b95e59b69ca59f143cb68bfbc640c6ad1430c50701930291d273e3af6b7ac3"
+        },
+        "selection.jsonl.gz": {
+          "rows": 90,
+          "sha256": "b09883c2bf840f64551a68d865be4c6f024e23f17881f64d06c04b2a6bada70c"
+        }
+      },
+      "status": "included",
+      "source_sets": [
+        "finben_german"
+      ],
+      "data_licenses": [
+        {
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "sources": [
+        {
+          "name": "UCI dataset and license",
+          "url": "https://doi.org/10.24432/C5NC77"
+        },
+        {
+          "name": "FinBen task and license",
+          "url": "https://huggingface.co/datasets/TheFinAI/en-german"
+        },
+        {
+          "name": "FinBen",
+          "url": "https://arxiv.org/abs/2402.12659"
+        }
+      ],
+      "source_notice": "Hans Hofmann, Statlog German Credit Data. Attribute the original dataset and its FinBen rendering."
+    },
+    {
+      "task_number": "25",
+      "task": "finben/lendingclub",
+      "title": "LendingClub",
+      "directory": "25_lendingclub",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 5935,
+        "train_e1.jsonl.gz": 5935,
+        "train_e2.jsonl.gz": 5935,
+        "selection.jsonl.gz": 1345
+      },
+      "files": {},
+      "status": "withheld",
+      "reason": "The FinBen card lists CC0 for the mirror. The data mirror reports separate provider terms. Redistribution permission for this snapshot is pending.",
+      "source_url": "https://www.kaggle.com/datasets/wordsforthewise/lending-club"
+    },
+    {
+      "task_number": "26",
+      "task": "finben/ccf",
+      "title": "CCF",
+      "directory": "26_ccf",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 7935,
+        "train_e1.jsonl.gz": 7935,
+        "train_e2.jsonl.gz": 7935,
+        "selection.jsonl.gz": 0
+      },
+      "files": {
+        "train_e0.jsonl.gz": {
+          "rows": 7935,
+          "sha256": "6884fdda90fd6a237cd02611597cabe878673c34372f9b9197726f5b773b2f2a"
+        },
+        "train_e1.jsonl.gz": {
+          "rows": 7935,
+          "sha256": "5d519f480c0049f7b2b3fa6137158587e63ab879d0ab863036b24fe607e75cc7"
+        },
+        "train_e2.jsonl.gz": {
+          "rows": 7935,
+          "sha256": "22d1a8c844a58a91f8bfe35b8f9502318d2a1102b92f3b9f53734e8d5d8fddd4"
+        }
+      },
+      "status": "included",
+      "source_sets": [
+        "finben_ccf"
+      ],
+      "data_licenses": [
+        {
+          "name": "ODbL 1.0",
+          "url": "https://opendatacommons.org/licenses/odbl/1-0/"
+        },
+        {
+          "name": "DbCL 1.0",
+          "url": "https://opendatacommons.org/licenses/dbcl/1-0/"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Original database and license",
+          "url": "https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud"
+        },
+        {
+          "name": "FinBen task and license",
+          "url": "https://huggingface.co/datasets/TheFinAI/en-ccf"
+        },
+        {
+          "name": "FinBen",
+          "url": "https://arxiv.org/abs/2402.12659"
+        },
+        {
+          "name": "CALM",
+          "url": "https://arxiv.org/abs/2310.00566"
+        }
+      ],
+      "source_notice": "ULB Machine Learning Group and Worldline, anonymized Credit Card Fraud Detection. FinJev distributes the adapted database as machine-readable JSONL. The database is under ODbL and its contents retain DbCL."
+    },
+    {
+      "task_number": "27",
+      "task": "finben/ccfraud",
+      "title": "CCFraud",
+      "directory": "27_ccfraud",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 7066,
+        "train_e1.jsonl.gz": 7066,
+        "train_e2.jsonl.gz": 7066,
+        "selection.jsonl.gz": 1035
+      },
+      "files": {},
+      "status": "withheld",
+      "reason": "The FinBen card labels the source Public. An explicit redistribution license for the original simulated Revolution Analytics records is unverified.",
+      "source_url": "https://huggingface.co/datasets/TheFinAI/en-ccfraud"
+    },
+    {
+      "task_number": "28",
+      "task": "finben/taiwan",
+      "title": "Taiwan bankruptcy",
+      "directory": "28_taiwan",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 2819,
+        "train_e1.jsonl.gz": 2818,
+        "train_e2.jsonl.gz": 2818,
+        "selection.jsonl.gz": 611
+      },
+      "files": {
+        "train_e0.jsonl.gz": {
+          "rows": 2819,
+          "sha256": "174765f26be9348889250d63da6224e646186934d4d329bc45607d6ee042b337"
+        },
+        "train_e1.jsonl.gz": {
+          "rows": 2818,
+          "sha256": "1ed16959090e7f8d3d194a282998d7313b7f8720220c52306bbe425e924510e2"
+        },
+        "train_e2.jsonl.gz": {
+          "rows": 2818,
+          "sha256": "28abcbc7789d1ec5ea5c5b3a4d7cb92bcf756cbf6fde54a5e3e9293b3b3c251d"
+        },
+        "selection.jsonl.gz": {
+          "rows": 611,
+          "sha256": "af1cf5001d4444f0e4798877bc813061f3e0dfeb0b90b93d59ff7291b3ab30f9"
+        }
+      },
+      "status": "included",
+      "source_sets": [
+        "finben_taiwan"
+      ],
+      "data_licenses": [
+        {
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "sources": [
+        {
+          "name": "UCI dataset and license",
+          "url": "https://doi.org/10.24432/C5004D"
+        },
+        {
+          "name": "FinBen task",
+          "url": "https://huggingface.co/datasets/TheFinAI/en-taiwan"
+        },
+        {
+          "name": "FinBen",
+          "url": "https://arxiv.org/abs/2402.12659"
+        },
+        {
+          "name": "CALM",
+          "url": "https://arxiv.org/abs/2310.00566"
+        }
+      ],
+      "source_notice": "Taiwan Economic Journal data, distributed by UCI and FinBen under CC BY 4.0. FinJev corrects the mapping of field names to values in the archived FinBen cases."
+    },
+    {
+      "task_number": "29",
+      "task": "finben/portoseguro",
+      "title": "Porto Seguro",
+      "directory": "29_portoseguro",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 8332,
+        "train_e1.jsonl.gz": 8332,
+        "train_e2.jsonl.gz": 8332,
+        "selection.jsonl.gz": 1190
+      },
+      "files": {},
+      "status": "withheld",
+      "reason": "The originating Porto Seguro competition governs access and sharing of the competition records.",
+      "source_url": "https://www.kaggle.com/competitions/porto-seguro-safe-driver-prediction/rules"
+    },
+    {
+      "task_number": "30",
+      "task": "finben/travelinsurance",
+      "title": "TravelInsurance",
+      "directory": "30_travelinsurance",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 8269,
+        "train_e1.jsonl.gz": 8269,
+        "train_e2.jsonl.gz": 8269,
+        "selection.jsonl.gz": 1217
+      },
+      "files": {},
+      "status": "withheld",
+      "reason": "The source listing applies ODbL to the database and reserves rights to the original authors for the contents. Permission to redistribute those contents is unverified.",
+      "source_url": "https://www.kaggle.com/datasets/mhdzahier/travel-insurance"
+    },
+    {
+      "task_number": "31",
+      "task": "corporate_rating",
+      "title": "Corporate rating",
+      "directory": "31_corporate_rating",
+      "paper_counts": {
+        "train_e0.jsonl.gz": 1680,
+        "train_e1.jsonl.gz": 1680,
+        "train_e2.jsonl.gz": 1680,
+        "selection.jsonl.gz": 0
+      },
+      "files": {
+        "train_e0.jsonl.gz": {
+          "rows": 1680,
+          "sha256": "0c61b8e09f8b434ff7238da86e063da10996e8ae28c209b035cf72dabbe6a60c"
+        },
+        "train_e1.jsonl.gz": {
+          "rows": 1680,
+          "sha256": "52ca0f2bcb184d6f9cad56aacfbba574507bfbaa49a6a3c44aa81a62fb08c3d9"
+        },
+        "train_e2.jsonl.gz": {
+          "rows": 1680,
+          "sha256": "755bcc9723cd4c27806f249bc76180c6ddd2f3ef22e3d05046e3bc18ca784893"
+        }
+      },
+      "status": "included",
+      "source_sets": [
+        "corporate_rating"
+      ],
+      "data_licenses": [
+        {
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Kaggle data release",
+          "url": "https://www.kaggle.com/datasets/agewerc/corporate-credit-rating"
+        },
+        {
+          "name": "OpenML license metadata",
+          "url": "https://www.openml.org/api/v1/json/data/43323"
+        }
+      ],
+      "source_notice": "Corporate Credit Rating, published by agewerc and distributed as OpenML 43323. Both archives list CC BY 4.0."
+    }
+  ]
+}
