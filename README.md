@@ -73,7 +73,7 @@ The weight file's SHA-256 is `b2982c735abe4a7acb41c0bab923cd55652bb25d1aef702e89
 
 Results are macro-averaged over the 30 tasks after averaging available source scores within each task. R@5% and R@10% measure the share of positive observations captured by reviewing the highest-scored 5% and 10% within each source.
 
-| Model | ROC-AUC&nbsp;↑&nbsp;[95%&nbsp;CI] | AP ↑ | Brier ↓ | NLL ↓ | ECE ↓ | R@5% ↑ | R@10% ↑ |
+| Model | ROC-AUC&nbsp;↑&nbsp;[95%&nbsp;CI] | AP&nbsp;↑ | Brier&nbsp;↓ | NLL&nbsp;↓ | ECE&nbsp;↓ | R@5%&nbsp;↑ | R@10%&nbsp;↑ |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | **FinJev (9B)** | **0.7805**&nbsp;[0.7714,&nbsp;0.7899] | **0.4156** | **0.0689** | **0.2302** | **0.0338** | **26.33%** | **38.49%** |
 | Clef-Flash (9B) | 0.6449&nbsp;[0.6334,&nbsp;0.6562] | 0.2171 | 0.2043 | 0.6328 | 0.2526 | 11.94% | 22.52% |
@@ -90,7 +90,7 @@ FinJev improves macro ROC-AUC by **13.56 percentage points** over Clef-Flash (pa
 
 Interval NLL scores the probability assigned to the observed level or range. Normalized RPS uses exact labels. The ordered macro gives equal weight to repayment severity and corporate credit rating.
 
-| Model | Severity NLL ↓ | Severity RPS ↓ | Rating NLL ↓ | Rating RPS ↓ | Macro NLL ↓ | Macro RPS ↓ |
+| Model | Severity NLL&nbsp;↓ | Severity RPS&nbsp;↓ | Rating NLL&nbsp;↓ | Rating RPS&nbsp;↓ | Macro NLL&nbsp;↓ | Macro RPS&nbsp;↓ |
 |---|---:|---:|---:|---:|---:|---:|
 | **FinJev (9B)** | **0.2588** | **0.1990** | **1.4093** | **0.1031** | **0.8340** | **0.1511** |
 | WeMM-JEV (27B) | 0.5899 | 0.3406 | 1.4882 | 0.1178 | 1.0391 | 0.2292 |
@@ -104,7 +104,7 @@ Interval NLL scores the probability assigned to the observed level or range. Nor
 
 XGBoost and LightGBM are fitted per task on the cases sampled for FinJev. TabPFN v2 uses up to 10,000 labeled context rows per task from the same training pool. The models score the same 30 binary tasks and test cases.
 
-| Model | ROC-AUC ↑ | AP ↑ | Brier ↓ | R@5% ↑ | R@10% ↑ |
+| Model | ROC-AUC&nbsp;↑ | AP&nbsp;↑ | Brier&nbsp;↓ | R@5%&nbsp;↑ | R@10%&nbsp;↑ |
 |---|---:|---:|---:|---:|---:|
 | **FinJev (9B)** | **0.7805** | **0.4156** | **0.0689** | 26.33% | **38.49%** |
 | TabPFN v2 | 0.7601 | 0.4062 | 0.0752 | **26.57%** | 36.34% |
@@ -113,7 +113,7 @@ XGBoost and LightGBM are fitted per task on the cases sampled for FinJev. TabPFN
 
 ### Held-out sources
 
-| Model | French motor R@5% ↑ | French motor R@10% ↑ | CardSim R@5% ↑ | CardSim R@10% ↑ |
+| Model | French motor R@5%&nbsp;↑ | French motor R@10%&nbsp;↑ | CardSim R@5%&nbsp;↑ | CardSim R@10%&nbsp;↑ |
 |---|---:|---:|---:|---:|
 | **FinJev (9B)** | **8.33%** | **15.91%** | **34.00%** | **43.00%** |
 | Clef-Flash (9B) | 6.82% | 12.12% | 20.00% | 32.00% |
