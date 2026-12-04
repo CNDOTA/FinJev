@@ -147,7 +147,7 @@ The evaluator reads both the complete paper bundle and the Hugging Face task-fil
 
 The run used BF16, eight GPUs, three epochs of **252,936** sampled cases, a global batch size of 64, and a 4,096-token input limit. The three epochs cover **518,590** distinct cases. A separate set of **13,950** cases from 27 source families is used for checkpoint selection.
 
-Start with the [per-task dataset directory](dataset/by-task). The [original data downloads](dataset/by-task#original-data-downloads) list the providers for all 31 tasks. Download the source data from those providers under their applicable access terms. The assembler verifies the frozen training manifest and loads the three epoch files from `train/latest` and the checkpoint-selection file from `selection/latest`.
+Start with the [per-task dataset directory](dataset). The [original data downloads](dataset#original-data-downloads) list the providers for all 31 tasks. Download the source data from those providers under their applicable access terms. The assembler verifies the frozen training manifest and loads the three epoch files from `train/latest` and the checkpoint-selection file from `selection/latest`.
 
 ```bash
 python -m FinJev.scripts.prepare_github_training --dataset /path/to/authorized/dataset \
